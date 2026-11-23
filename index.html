@@ -154,7 +154,7 @@
                  </div>
                  <div class="row row-grid justify-content-between align-items-center text-left">
                      <div class="col-12">
-                         <h2 class="h1 text-white">Blackcoin More Wallet</h2>
+                         <h2 class="h1 text-white mt-0">Blackcoin More Wallet</h2>
                          <p class="text-white mb-3">Enables anyone to send and receive Blackcoin and mine new coins
                              by staking.</p>
                          <p class="text-white mb-3">
@@ -380,8 +380,9 @@
      function closeMobileNav() {
          if (typeof blackKit !== 'undefined' && blackKit.misc.navbar_menu_visible == 1) {
              $('.navbar-toggler').first().trigger('click');
+         } else {
+             $('#navigation.show').collapse('hide');
          }
-         $('#navigation.show').collapse('hide');
      }
 
      function scrollToDownload() {
