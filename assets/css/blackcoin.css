@@ -34,3 +34,14 @@
         min-height: 130vh !important;
     }
 }
+
+.alert.alert-gold {
+    background-color: #ce9a52;
+    border-color: #ffd36b;
+    color: #111015;
+}
+
+.alert.alert-gold .alert-link {
+    color: #111015;
+    text-decoration: underline;
+}
