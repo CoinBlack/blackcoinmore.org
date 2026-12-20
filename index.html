@@ -20,10 +20,10 @@
      <meta charset="utf-8">
      <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
      <meta name="title" content="Blackcoin More">
-     <meta name="description" content="Download here the latest Blackcoin More wallet. Blackcoin is the original decentralised and eco-friendly currency with near-instant transaction speeds and negligible transaction fees built upon Proof of Stake 3.1 since 2014!">
+     <meta name="description" content="Download here the latest Blackcoin More wallet. Blackcoin is the original decentralised and eco-friendly currency with near-instant transaction speeds and negligible transaction fees built upon Proof of Stake 3.2 since 2014!">
      <meta property="og:type" content="website">
      <meta property="og:title" content="Blackcoin More Wallet">
-     <meta property="og:description" content="Download here the latest Blackcoin More wallet. Blackcoin is the original decentralised and eco-friendly currency with near-instant transaction speeds and negligible transaction fees built upon Proof of Stake 3.1 since 2014!">
+     <meta property="og:description" content="Download here the latest Blackcoin More wallet. Blackcoin is the original decentralised and eco-friendly currency with near-instant transaction speeds and negligible transaction fees built upon Proof of Stake 3.2 since 2014!">
      <meta property="og:image" content="https://blackcoinmore.org/assets/img/logo-blk-bw.png">
      <meta property="og:url" content="https://blackcoinmore.org/">
      <link rel="apple-touch-icon" sizes="76x76" href="./assets/img/logo-blk-bw.png">
@@ -39,7 +39,7 @@
      <!-- CSS Files -->
      <link href="./assets/css/blk-design-system.css" rel="stylesheet">
      <!-- CSS Blackcoin -->
-     <link href="./assets/css/blackcoin.css?v=2" rel="stylesheet">
+     <link href="./assets/css/blackcoin.css?v=3" rel="stylesheet">
  </head>
  
  <body class="landing-page">
@@ -146,7 +146,7 @@
                          <p class="text-white mb-3">The original decentralised and eco-friendly currency with
                              near-instant
                              transaction speeds and negligible transaction fees built upon <em>Proof
-                                 of Stake 3.1</em> since 2014!</p>
+                                 of Stake 3.2</em> since 2014!</p>
                      </div>
                      <div class="col-lg-5 col-md-5">
                          <img src="./assets/img/logo-blk-bw.png" alt="Blackcoin logo" class="img-fluid">
@@ -164,9 +164,14 @@
                      </div>
                  </div>
                  <div class="row row-grid justify-content-center">
-                     <div class="text-center col-md-12 col-lg-8">
+                     <div class="text-center col-12">
                          <div class="alert alert-gold" role="alert">
-                             <strong>MANDATORY EMERGENCY HARDFORK:</strong> Upgrade ASAP to <strong>v28.4.1</strong> or <strong>v26.2.1</strong> before <strong>Monday, November 30, 2026 at 13:00:00 UTC</strong> (Protocol V3.2).
+                             <strong>MANDATORY UPGRADE (Protocol V3.2 Active):</strong> Protocol V3.2 activated on <strong>November 30, 2026 at 13:00 UTC</strong>. Nodes on older versions may be on the wrong chain — upgrade to <strong>v28.4.2</strong> or <strong>v26.2.2</strong>.<br>
+                             <a class="alert-link" href="https://blog.blackcoin.nl/blackcoin-more-pre-v3-2-fee-double-counting-bug-mainnet-incident-report/" target="_blank" rel="noopener noreferrer">Incident report</a> · <a class="alert-link" href="https://blog.blackcoin.nl/stuck-on-the-wrong-chain-how-to-fix-your-blackcoin-more-node/" target="_blank" rel="noopener noreferrer">Stuck on the wrong chain? Recovery guide</a>
+                         </div>
+                         <div class="alert alert-advisory" role="alert">
+                             <strong>SECURITY ADVISORY:</strong> “Blackcoin Core 30.1.x” / “Quantum Quasar” is <strong>NOT</strong> official or endorsed by our team. Beware unofficial “mandatory update” requests.<br>
+                             <a class="alert-link" href="https://blog.blackcoin.nl/important-warning-about-qq-fork/" target="_blank" rel="noopener noreferrer">Read the full security warning</a>
                          </div>
                          <a href="#download-section" onclick="event.preventDefault(); scrollToDownload()"
                             class="btn btn-primary btn-round btn-lg" role="button">
@@ -189,7 +194,7 @@
                          </button>
                          <span data-notify="icon" class="tim-icons icon-bulb-63"></span>
                          <span>
-                                 <b> <a class="alert-link" href="#v28-4-1">Latest version (v28.x)</a> - </b> v28.4.1-440d76b @ 2026-11-27</span>
+                                 <b> <a class="alert-link" href="#v28-4-2">Latest version (v28.x)</a> - </b> v28.4.2-307c844 @ 2026-12-20</span>
                      </div>
                      <div class="alert alert-info alert-with-icon">
                          <button type="button" class="close" data-dismiss="alert" aria-label="Close">
@@ -197,56 +202,64 @@
                          </button>
                          <span data-notify="icon" class="tim-icons icon-bulb-63"></span>
                          <span>
-                                 <b> <a class="alert-link" href="#v26-2-1">Latest version (v26.x)</a> - </b> v26.2.1-6a307af @ 2026-11-27</span>
+                                 <b> <a class="alert-link" href="#v26-2-2">Latest version (v26.x)</a> - </b> v26.2.2-6a6ae99 @ 2026-12-20</span>
                      </div>
                      <div class="row justify-content-md-start">
                          <div id="links">
                              <h3 class="ml-4">Download Blackcoin More Wallet</h3>
                              <div class="container">
                                  <div class="row mx-2">
-                                    <div class="alert alert-gold" role="alert">
-                                        <strong>MANDATORY EMERGENCY HARDFORK (Protocol V3.2)</strong><br>
-                                        Please upgrade your nodes <strong>ASAP</strong> before <strong>Monday, November 30, 2026 at 13:00:00 UTC</strong>.<br>
-                                        Choose either <strong>v28.4.1</strong> or <strong>v26.2.1</strong> below. Make sure to <strong>BACKUP</strong> your <em>wallet.dat</em> file before upgrading.
+                                    <div class="alert alert-gold w-100" role="alert">
+                                        <strong>MANDATORY UPGRADE (Protocol V3.2 Active)</strong><br>
+                                        Protocol V3.2 activated on <strong>November 30, 2026 at 13:00 UTC</strong>; nodes on older versions may be on the wrong chain.<br>
+                                        Choose either <strong>v28.4.2</strong> or <strong>v26.2.2</strong> below. Make sure to <strong>BACKUP</strong> your <em>wallet.dat</em> file before upgrading.<br>
+                                        More info: <a class="alert-link" href="https://blog.blackcoin.nl/blackcoin-more-pre-v3-2-fee-double-counting-bug-mainnet-incident-report/" target="_blank" rel="noopener noreferrer">Mainnet incident report</a> · <a class="alert-link" href="https://blog.blackcoin.nl/stuck-on-the-wrong-chain-how-to-fix-your-blackcoin-more-node/" target="_blank" rel="noopener noreferrer">Stuck on the wrong chain? How to fix your node</a>
                                     </div>
                                  </div>
-                                 <h4 class="mt-2" style="margin-left: .75rem !important;" id="v28-4-1">Stable release — v28.4.1</h4>
+                                 <div class="row mx-2">
+                                    <div class="alert alert-advisory w-100" role="alert">
+                                        <strong>SECURITY ADVISORY — Official Releases Only</strong><br>
+                                        “Blackcoin Core 30.1.x” / “Quantum Quasar” is <strong>NOT</strong> official or endorsed by our team. Beware unofficial “mandatory update” requests.<br>
+                                        Only use official releases from <strong>blackcoinmore.org</strong> or <strong>github.com/CoinBlack/blackcoin-more</strong> — <a class="alert-link" href="https://blog.blackcoin.nl/important-warning-about-qq-fork/" target="_blank" rel="noopener noreferrer">Read the security advisory</a>.
+                                    </div>
+                                 </div>
+                                 <h4 class="mt-2" style="margin-left: .75rem !important;" id="v28-4-2">Stable release — v28.4.2</h4>
                                  <div class="row">
-                                     <a class="btn btn-link" href="https://github.com/CoinBlack/blackcoin-more/releases/download/v28.4.1/blackcoin-28.4.1-win64-setup.exe">Windows x64 (setup)</a>
-                                     <a class="btn btn-link" href="https://github.com/CoinBlack/blackcoin-more/releases/download/v28.4.1/blackcoin-more-28.4.1-x86_64-w64-mingw32.zip">Windows x64 (binaries)</a>
-                                     <a class="btn btn-link" href="https://github.com/CoinBlack/blackcoin-more/releases/download/v28.4.1/blackcoin-more-28.4.1-x86_64-pc-linux-gnu.tar.gz">Linux x64</a>
-                                     <a class="btn btn-link" href="https://github.com/CoinBlack/blackcoin-more/releases/download/v28.4.1/blackcoin-more-28.4.1-i686-pc-linux-gnu.tar.gz">Linux x86</a>
-                                     <a class="btn btn-link" href="https://github.com/CoinBlack/blackcoin-more/releases/download/v28.4.1/blackcoin-more-28.4.1-arm-linux-gnueabihf.tar.gz">ARMv7</a>
-                                     <a class="btn btn-link" href="https://github.com/CoinBlack/blackcoin-more/releases/download/v28.4.1/blackcoin-more-28.4.1-aarch64-linux-gnu.tar.gz">ARM64</a>
-                                     <a class="btn btn-link" href="https://github.com/CoinBlack/blackcoin-more/releases/download/v28.4.1/blackcoin-more-28.4.1-x86_64-apple-QT-app.zip">macOS x64 (app)</a>
-                                     <a class="btn btn-link" href="https://github.com/CoinBlack/blackcoin-more/releases/download/v28.4.1/blackcoin-more-28.4.1-x86_64-apple-darwin.tar.gz">macOS x64 (binaries)</a>
-                                     <a class="btn btn-link" href="https://github.com/CoinBlack/blackcoin-more/releases/download/v28.4.1/blackcoin-more-28.4.1-arm64-apple-QT-app.zip">macOS ARM64 (app)</a>
-                                     <a class="btn btn-link" href="https://github.com/CoinBlack/blackcoin-more/releases/download/v28.4.1/blackcoin-more-28.4.1-arm64-apple-darwin.tar.gz">macOS ARM64 (binaries)</a>
+                                     <a class="btn btn-link" href="https://github.com/CoinBlack/blackcoin-more/releases/download/v28.4.2/blackcoin-more-28.4.2-win64-setup.zip">Windows x64 (setup)</a>
+                                     <a class="btn btn-link" href="https://github.com/CoinBlack/blackcoin-more/releases/download/v28.4.2/blackcoin-more-28.4.2-x86_64-w64-mingw32.zip">Windows x64 (binaries)</a>
+                                     <a class="btn btn-link" href="https://github.com/CoinBlack/blackcoin-more/releases/download/v28.4.2/blackcoin-more-28.4.2-x86_64-pc-linux-gnu.tar.gz">Linux x64</a>
+                                     <a class="btn btn-link" href="https://github.com/CoinBlack/blackcoin-more/releases/download/v28.4.2/blackcoin-more-28.4.2-i686-pc-linux-gnu.tar.gz">Linux x86</a>
+                                     <a class="btn btn-link" href="https://github.com/CoinBlack/blackcoin-more/releases/download/v28.4.2/blackcoin-more-28.4.2-arm-linux-gnueabihf.tar.gz">ARMv7</a>
+                                     <a class="btn btn-link" href="https://github.com/CoinBlack/blackcoin-more/releases/download/v28.4.2/blackcoin-more-28.4.2-aarch64-linux-gnu.tar.gz">ARM64</a>
+                                     <a class="btn btn-link" href="https://github.com/CoinBlack/blackcoin-more/releases/download/v28.4.2/blackcoin-more-28.4.2-x86_64-apple-QT-app.zip">macOS x64 (app)</a>
+                                     <a class="btn btn-link" href="https://github.com/CoinBlack/blackcoin-more/releases/download/v28.4.2/blackcoin-more-28.4.2-x86_64-apple-darwin.tar.gz">macOS x64 (binaries)</a>
+                                     <a class="btn btn-link" href="https://github.com/CoinBlack/blackcoin-more/releases/download/v28.4.2/blackcoin-more-28.4.2-arm64-apple-QT-app.zip">macOS ARM64 (app)</a>
+                                     <a class="btn btn-link" href="https://github.com/CoinBlack/blackcoin-more/releases/download/v28.4.2/blackcoin-more-28.4.2-arm64-apple-darwin.tar.gz">macOS ARM64 (binaries)</a>
                                  </div>
                                  <div class="row mt-1">
-                                    <a class="btn btn-link" href="https://hub.docker.com/r/blackcoinorg/blackcoin-more-28.4.1-debian">Docker image (Debian)</a>
-                                    <a class="btn btn-link" href="https://hub.docker.com/r/blackcoinorg/blackcoin-more-28.4.1-minimal">Docker image (minimal)</a>
+                                    <a class="btn btn-link" href="https://hub.docker.com/r/blackcoinorg/blackcoin-more-28.4.2-debian">Docker image (Debian)</a>
+                                    <a class="btn btn-link" href="https://hub.docker.com/r/blackcoinorg/blackcoin-more-28.4.2-minimal">Docker image (minimal)</a>
                                  </div>
                                  <div class="row mt-1">
-                                    <a class="btn btn-link" href="https://github.com/CoinBlack/blackcoin-more/releases/tag/v28.4.1">Release information (v28.4.1)</a>
+                                    <a class="btn btn-link" href="https://github.com/CoinBlack/blackcoin-more/releases/tag/v28.4.2">Release information (v28.4.2)</a>
                                  </div>
                                  <hr>
-                                 <h4 class="mt-2" style="margin-left: .75rem !important;" id="v26-2-1">Stable release — v26.2.1</h4>
+                                 <h4 class="mt-2" style="margin-left: .75rem !important;" id="v26-2-2">Stable release — v26.2.2</h4>
                                  <div class="row">
-                                     <a class="btn btn-link" href="https://github.com/CoinBlack/blackcoin-more/releases/download/v26.2.1/blackcoin-26.2.1-win64-setup.exe">Windows x64 (setup)</a>
-                                     <a class="btn btn-link" href="https://github.com/CoinBlack/blackcoin-more/releases/download/v26.2.1/blackcoin-more-26.2.1-x86_64-w64-mingw32.zip">Windows x64 (binaries)</a>
-                                     <a class="btn btn-link" href="https://github.com/CoinBlack/blackcoin-more/releases/download/v26.2.1/blackcoin-more-26.2.1-x86_64-pc-linux-gnu.tar.gz">Linux x64</a>
-                                     <a class="btn btn-link" href="https://github.com/CoinBlack/blackcoin-more/releases/download/v26.2.1/blackcoin-more-26.2.1-i686-pc-linux-gnu.tar.gz">Linux x86</a>
-                                     <a class="btn btn-link" href="https://github.com/CoinBlack/blackcoin-more/releases/download/v26.2.1/blackcoin-more-26.2.1-arm-linux-gnueabihf.tar.gz">ARMv7</a>
-                                     <a class="btn btn-link" href="https://github.com/CoinBlack/blackcoin-more/releases/download/v26.2.1/blackcoin-more-26.2.1-aarch64-linux-gnu.tar.gz">ARM64</a>
-                                     <a class="btn btn-link" href="https://github.com/CoinBlack/blackcoin-more/releases/download/v26.2.1/blackcoin-more-26.2.1-x86_64-apple-QT-app.zip">macOS x64 (app)</a>
-                                     <a class="btn btn-link" href="https://github.com/CoinBlack/blackcoin-more/releases/download/v26.2.1/blackcoin-more-26.2.1-x86_64-apple-darwin.tar.gz">macOS x64 (binaries)</a>
-                                     <a class="btn btn-link" href="https://github.com/CoinBlack/blackcoin-more/releases/download/v26.2.1/blackcoin-more-26.2.1-arm64-apple-QT-app.zip">macOS ARM64 (app)</a>
-                                     <a class="btn btn-link" href="https://github.com/CoinBlack/blackcoin-more/releases/download/v26.2.1/blackcoin-more-26.2.1-arm64-apple-darwin.tar.gz">macOS ARM64 (binaries)</a>
+                                     <a class="btn btn-link" href="https://github.com/CoinBlack/blackcoin-more/releases/download/v26.2.2/blackcoin-more-26.2.2-win64-setup.zip">Windows x64 (setup)</a>
+                                     <a class="btn btn-link" href="https://github.com/CoinBlack/blackcoin-more/releases/download/v26.2.2/blackcoin-more-26.2.2-x86_64-w64-mingw32.zip">Windows x64 (binaries)</a>
+                                     <a class="btn btn-link" href="https://github.com/CoinBlack/blackcoin-more/releases/download/v26.2.2/blackcoin-more-26.2.2-x86_64-pc-linux-gnu.tar.gz">Linux x64</a>
+                                     <a class="btn btn-link" href="https://github.com/CoinBlack/blackcoin-more/releases/download/v26.2.2/blackcoin-more-26.2.2-i686-pc-linux-gnu.tar.gz">Linux x86</a>
+                                     <a class="btn btn-link" href="https://github.com/CoinBlack/blackcoin-more/releases/download/v26.2.2/blackcoin-more-26.2.2-arm-linux-gnueabihf.tar.gz">ARMv7</a>
+                                     <a class="btn btn-link" href="https://github.com/CoinBlack/blackcoin-more/releases/download/v26.2.2/blackcoin-more-26.2.2-aarch64-linux-gnu.tar.gz">ARM64</a>
+                                     <a class="btn btn-link" href="https://github.com/CoinBlack/blackcoin-more/releases/download/v26.2.2/blackcoin-more-26.2.2-x86_64-apple-QT-app.zip">macOS x64 (app)</a>
+                                     <a class="btn btn-link" href="https://github.com/CoinBlack/blackcoin-more/releases/download/v26.2.2/blackcoin-more-26.2.2-x86_64-apple-darwin.tar.gz">macOS x64 (binaries)</a>
+                                     <a class="btn btn-link" href="https://github.com/CoinBlack/blackcoin-more/releases/download/v26.2.2/blackcoin-more-26.2.2-arm64-apple-QT-app.zip">macOS ARM64 (app)</a>
+                                     <a class="btn btn-link" href="https://github.com/CoinBlack/blackcoin-more/releases/download/v26.2.2/blackcoin-more-26.2.2-arm64-apple-darwin.tar.gz">macOS ARM64 (binaries)</a>
                                  </div>
                                  <div class="row mt-1">
-                                    <a class="btn btn-link" href="https://hub.docker.com/r/blackcoinorg/blackcoin-more-26.2.1-debian">Docker image (Debian)</a>
-                                    <a class="btn btn-link" href="https://hub.docker.com/r/blackcoinorg/blackcoin-more-26.2.1-minimal">Docker image (minimal)</a>
+                                    <a class="btn btn-link" href="https://hub.docker.com/r/blackcoinorg/blackcoin-more-26.2.2-debian">Docker image (Debian)</a>
+                                    <a class="btn btn-link" href="https://hub.docker.com/r/blackcoinorg/blackcoin-more-26.2.2-minimal">Docker image (minimal)</a>
                                  </div>
                                  <!--
                                  <div class="row mt-1">  
@@ -255,7 +268,7 @@
                                  </div>
                                  -->
                                  <div class="row mt-1">
-                                    <a class="btn btn-link" href="https://github.com/CoinBlack/blackcoin-more/releases/tag/v26.2.1">Release information (v26.2.1)</a>
+                                    <a class="btn btn-link" href="https://github.com/CoinBlack/blackcoin-more/releases/tag/v26.2.2">Release information (v26.2.2)</a>
                                  </div>
                                  <!--
                                  <hr>

@@ -29,10 +29,26 @@
     max-height: max-content !important;
 }
 
-@media (max-height: 799px) {
-    .top-block {
-        min-height: 130vh !important;
-    }
+.page-header.top-block {
+    display: flex;
+    align-items: center;
+    min-height: 100vh;
+    padding: 90px 0 40px;
+}
+
+.page-header.top-block .container {
+    height: auto;
+    position: relative;
+    z-index: 2;
+}
+
+.page-header.top-block .content-center {
+    position: relative;
+    top: auto;
+    left: auto;
+    transform: none;
+    margin: 0 auto;
+    padding: 0 15px;
 }
 
 .alert.alert-gold {
@@ -43,5 +59,16 @@
 
 .alert.alert-gold .alert-link {
     color: #111015;
+    text-decoration: underline;
+}
+
+.alert.alert-advisory {
+    background-color: #9b1c2c;
+    border: 1px solid #f05252;
+    color: #ffffff;
+}
+
+.alert.alert-advisory .alert-link {
+    color: #ffffff;
     text-decoration: underline;
 }
