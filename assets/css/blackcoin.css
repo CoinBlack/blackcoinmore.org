@@ -1,3 +1,20 @@
+@font-face {
+    font-family: "Poppins Fallback";
+    src: local("Arial"), local("Helvetica Neue"), local("Helvetica");
+    size-adjust: 112%;
+    ascent-override: 94%;
+    descent-override: 31%;
+    line-gap-override: 0%;
+}
+
+body {
+    font-family: "Poppins", "Poppins Fallback", sans-serif;
+}
+
+.landing-page {
+    background-image: none;
+}
+
 .faq {
     font-size:large;
     white-space: normal;
@@ -13,6 +30,7 @@
 
 .support-blackcoin img {
     height: 200px !important;
+    width: auto;
     margin: -0.5em auto 1em;
 }
 
@@ -23,6 +41,57 @@
 
 .support-blackcoin span.address:hover {
     color: #999;
+}
+
+.landing-page .content-center img.img-fluid {
+    width: auto;
+}
+
+.landing-page .content-center img.path,
+.landing-page .content-center img.path2,
+.path,
+.path2 {
+    height: auto;
+}
+
+.landing-page .content-center img.shapes,
+.shapes {
+    width: auto;
+}
+
+footer.text-muted {
+    color: #9aa3ad !important;
+}
+
+.navbar .navbar-nav a.nav-link .social-icon {
+    width: 1.15em;
+    height: 1.15em;
+    fill: currentColor;
+    vertical-align: -0.15em;
+    margin-right: 5px;
+    display: inline-block;
+}
+
+.alert .alert-icon-svg {
+    width: 22px;
+    height: 22px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    display: block;
+}
+
+.close-icon-svg {
+    width: 16px;
+    height: 16px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    display: inline-block;
+    vertical-align: middle;
 }
 
 .page-header {
@@ -57,9 +126,17 @@
     color: #111015;
 }
 
+body [data-background-color]:not([data-background-color="gray"]) .alert.alert-gold a.alert-link,
 .alert.alert-gold .alert-link {
     color: #111015;
     text-decoration: underline;
+}
+
+body [data-background-color]:not([data-background-color="gray"]) .alert.alert-gold a.alert-link:hover,
+body [data-background-color]:not([data-background-color="gray"]) .alert.alert-gold a.alert-link:focus,
+.alert.alert-gold .alert-link:hover,
+.alert.alert-gold .alert-link:focus {
+    color: #000000;
 }
 
 .alert.alert-advisory {

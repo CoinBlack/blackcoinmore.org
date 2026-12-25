@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+  <defs>
+    <pattern id="s" width="32" height="32" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="32" fill="#ffffff"/>
+    </pattern>
+  </defs>
+  <rect width="300" height="300" fill="url(#s)"/>
+</svg>
