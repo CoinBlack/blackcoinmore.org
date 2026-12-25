@@ -1,0 +1,38 @@
+# Blackcoin More
+
+> Official download portal for the Blackcoin More wallet. Blackcoin is a decentralized, eco-friendly Proof of Stake (v3.2) cryptocurrency operating since 2014 with near-instant transaction speeds and negligible fees.
+
+## Security Advisory
+
+- Only download official Blackcoin More releases from [blackcoinmore.org](https://blackcoinmore.org/) or [github.com/CoinBlack/blackcoin-more](https://github.com/CoinBlack/blackcoin-more/releases).
+- "Blackcoin Core 30.1.x" / "Quantum Quasar" is **NOT** official and is **NOT** endorsed by the Blackcoin More team. Beware unofficial "mandatory update" requests.
+- [Full Security Warning about the QQ Fork](https://blog.blackcoin.nl/important-warning-about-qq-fork/): Official statement on unofficial forks and update claims.
+
+## Mandatory Upgrade (Protocol V3.2)
+
+- Protocol V3.2 activated on November 30, 2026 at 13:00 UTC. Nodes running older versions may be on the wrong chain. Always back up `wallet.dat` before upgrading.
+- [Mainnet Incident Report](https://blog.blackcoin.nl/blackcoin-more-pre-v3-2-fee-double-counting-bug-mainnet-incident-report/): Technical details on the pre-v3.2 incident.
+- [Wrong-Chain Recovery Guide](https://blog.blackcoin.nl/stuck-on-the-wrong-chain-how-to-fix-your-blackcoin-more-node/): Step-by-step instructions to fix a node stuck on the wrong chain.
+
+## Official Releases
+
+Always verify the latest releases on [blackcoinmore.org](https://blackcoinmore.org/) or [GitHub Releases](https://github.com/CoinBlack/blackcoin-more/releases).
+
+- [Blackcoin More v28.4.2 Release](https://github.com/CoinBlack/blackcoin-more/releases/tag/v28.4.2): Current stable v28.x release (Windows, Linux, ARM, macOS, and Docker images).
+- [Blackcoin More v26.2.2 Release](https://github.com/CoinBlack/blackcoin-more/releases/tag/v26.2.2): Current stable v26.x release (Windows, Linux, ARM, macOS, and Docker images).
+- [Docker Hub — v28.4.2 Debian](https://hub.docker.com/r/blackcoinorg/blackcoin-more-28.4.2-debian): Official Debian-based Docker image.
+- [Docker Hub — v28.4.2 Minimal](https://hub.docker.com/r/blackcoinorg/blackcoin-more-28.4.2-minimal): Official minimal Docker image.
+
+## Official Protocol & Community Links
+
+- [GitHub (Official Repositories)](https://github.com/CoinBlack/): Official source code and releases.
+- [Blackcoin Protocol Website](https://blackcoin.org/): Protocol-focused website.
+- [Development & Community Website](https://blackcoin.nl/): Community blog, announcements, and guides.
+- [Discord (Support)](https://discord.blackcoin.nl): Primary community and support channel.
+- [Telegram](https://t.me/blackcoin): Official Blackcoin Telegram group.
+- [Development & Community Telegram](https://t.me/blackcoinnl): Development and community Telegram channel.
+- [X (@BlackcoinOrg)](https://x.com/BlackcoinOrg): Official X account.
+- [X (@BlackcoinNL)](https://x.com/BlackcoinNL): Development and community X account.
+- [Reddit (r/blackcoin)](https://www.reddit.com/r/blackcoin): Official subreddit.
+- [Bitcointalk Thread](https://bitcointalk.org/index.php?topic=3017838.new#new): Official community discussion thread.
+- [GitLab (Archive)](https://gitlab.com/blackcoin/): Archived repositories.
